@@ -1,7 +1,7 @@
 # Roadmap
 
-- 0.1.0 Foundation: visible colour and coordinate alphabet, deterministic SVG, manual specification, decoder, tests.
-- 0.2.0 Scribe: visual editor and selectable accessible palettes, manual reading aids.
+- 0.1.0 Foundation (implemented): visible colour and coordinate alphabet, deterministic SVG, manual specification, decoder, tests.
+- 0.2.0 Scribe (implemented, browser end-to-end validation pending): offline browser composer, three selectable palettes, coordinate inspection and SVG/PNG export.
 - 0.3.0 Architect: composition templates, varied geometric symbol families, typography-independent visual grammar, print calibration.
 - 0.4.0 Sentinel: richer artistic grammar, phrase notation, structured layers and error correction.
 - 0.5.0 Sovereign: independent interpretation research; evaluate standard authenticated encryption separately from the visual representation. Do not describe visual complexity as proven security.

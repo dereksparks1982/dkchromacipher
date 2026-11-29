@@ -1,3 +1,6 @@
 "use strict";
-const count=require("./cases.cjs")(require("../src/chroma.cjs"));
-console.log("PASS: "+count+" assertions");
+const api=require("../src/chroma.cjs");
+const fs=require("node:fs");
+const base=require("./cases.cjs")(api);
+const next=require("./scribe.cjs")(api,fs.readFileSync(require("node:path").join(__dirname,"../examples/foundation.svg"),"utf8"));
+console.log("PASS: "+(base+next)+" assertions");
