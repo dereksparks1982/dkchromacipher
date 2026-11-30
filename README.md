@@ -1,6 +1,6 @@
 # DK ChromaCipher
 
-**Where art becomes language.** | DK Softworks | v0.2.0 · Scribe
+**Where art becomes language.** | DK Softworks | v0.3.0 · Architect
 
 [Русская версия](README.ru.md)
 
@@ -10,9 +10,9 @@ CCC-1 implements four triangular faces per tile, four colours and a positional a
 
 ## Try it
 
-Open [studio/index.html](studio/index.html) locally in a modern browser after cloning or downloading the repository. Compose artwork, choose one of three palettes, inspect coordinates, and save SVG or PNG. Open original SVG files to recover text. No browser server is required.
+Open [studio/index.html](studio/index.html) locally in a modern browser after cloning or downloading the repository. Compose artwork, choose one of three palettes, two new mixed-polygon compositions or classic facets, and 8, 16 or 24 columns (classic remains 16), inspect coordinates, and save SVG or PNG. Open original SVG files to recover text. No browser server is required.
 
-[Palette and coordinate guide](specs/scribe.md).
+[Palette and coordinate guide](specs/scribe.md) · [Architect specification](specs/architect.md) · [Constructivist artwork](examples/architect-constructivist.svg) · [Stained glass artwork](examples/architect-stained.svg).
 
 ### Command line
 
@@ -26,4 +26,4 @@ node tests/test.cjs
 
 [Specification](specs/ccc-1.md) · [Roadmap](ROADMAP.md) · [Sample artwork](examples/foundation.svg)
 
-The public CCC-1 mapping provides no confidentiality. The integrity checksum detects accidental errors, not malicious changes. Printing and camera recognition are future work. Distribution terms are pending owner approval.
+The public CCC-1 and CCC-2 mappings provide no confidentiality. A separate private-key protected mode is a core roadmap requirement, not yet implemented. The integrity checksum detects accidental errors, not malicious changes. Printing and camera recognition are future work. Distribution terms are pending owner approval.

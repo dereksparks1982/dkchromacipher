@@ -1,0 +1,354 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 352">
+  <polygon points="0,0 16,0 16,16 0,16" fill="#eee8da"/>
+  <polygon points="16,0 32,0 32,16 16,16" fill="#a8243b"/>
+  <polygon points="16,16 32,16 32,32 16,32" fill="#a8243b"/>
+  <polygon points="0,16 16,16 16,32 0,32" fill="#bc9954"/>
+  <polygon points="32,0 64,0 64,10 32,6" fill="#eee8da"/>
+  <polygon points="32,6 64,10 64,16 32,16" fill="#a8243b"/>
+  <polygon points="32,16 64,16 64,22 32,26" fill="#eee8da"/>
+  <polygon points="32,26 64,22 64,32 32,32" fill="#a8243b"/>
+  <polygon points="64,0 96,0 86,16" fill="#eee8da"/>
+  <polygon points="96,0 96,32 86,16" fill="#a8243b"/>
+  <polygon points="96,32 64,32 86,16" fill="#eee8da"/>
+  <polygon points="64,32 64,0 86,16" fill="#eee8da"/>
+  <polygon points="96,0 112,0 112,16 96,16" fill="#a8243b"/>
+  <polygon points="112,0 128,0 128,16 112,16" fill="#a8243b"/>
+  <polygon points="112,16 128,16 128,32 112,32" fill="#eee8da"/>
+  <polygon points="96,16 112,16 112,32 96,32" fill="#eee8da"/>
+  <polygon points="128,0 160,0 160,10 128,6" fill="#a8243b"/>
+  <polygon points="128,6 160,10 160,16 128,16" fill="#a8243b"/>
+  <polygon points="128,16 160,16 160,22 128,26" fill="#eee8da"/>
+  <polygon points="128,26 160,22 160,32 128,32" fill="#a8243b"/>
+  <polygon points="160,0 192,0 170,16" fill="#a8243b"/>
+  <polygon points="192,0 192,32 170,16" fill="#a8243b"/>
+  <polygon points="192,32 160,32 170,16" fill="#eee8da"/>
+  <polygon points="160,32 160,0 170,16" fill="#eee8da"/>
+  <polygon points="192,0 208,0 208,16 192,16" fill="#a8243b"/>
+  <polygon points="208,0 224,0 224,16 208,16" fill="#a8243b"/>
+  <polygon points="208,16 224,16 224,32 208,32" fill="#eee8da"/>
+  <polygon points="192,16 208,16 208,32 192,32" fill="#204b83"/>
+  <polygon points="224,0 256,0 256,10 224,6" fill="#eee8da"/>
+  <polygon points="224,6 256,10 256,16 224,16" fill="#eee8da"/>
+  <polygon points="224,16 256,16 256,22 224,26" fill="#a8243b"/>
+  <polygon points="224,26 256,22 256,32 224,32" fill="#204b83"/>
+  <polygon points="0,32 32,32 32,42 0,38" fill="#bc9954"/>
+  <polygon points="0,38 32,42 32,48 0,48" fill="#bc9954"/>
+  <polygon points="0,48 32,48 32,54 0,58" fill="#bc9954"/>
+  <polygon points="0,58 32,54 32,64 0,64" fill="#bc9954"/>
+  <polygon points="32,32 64,32 54,48" fill="#eee8da"/>
+  <polygon points="64,32 64,64 54,48" fill="#204b83"/>
+  <polygon points="64,64 32,64 54,48" fill="#bc9954"/>
+  <polygon points="32,64 32,32 54,48" fill="#204b83"/>
+  <polygon points="64,32 80,32 80,48 64,48" fill="#204b83"/>
+  <polygon points="80,32 96,32 96,48 80,48" fill="#a8243b"/>
+  <polygon points="80,48 96,48 96,64 80,64" fill="#a8243b"/>
+  <polygon points="64,48 80,48 80,64 64,64" fill="#bc9954"/>
+  <polygon points="96,32 128,32 128,42 96,38" fill="#bc9954"/>
+  <polygon points="96,38 128,42 128,48 96,48" fill="#a8243b"/>
+  <polygon points="96,48 128,48 128,54 96,58" fill="#a8243b"/>
+  <polygon points="96,58 128,54 128,64 96,64" fill="#a8243b"/>
+  <polygon points="128,32 160,32 138,48" fill="#eee8da"/>
+  <polygon points="160,32 160,64 138,48" fill="#a8243b"/>
+  <polygon points="160,64 128,64 138,48" fill="#bc9954"/>
+  <polygon points="128,64 128,32 138,48" fill="#eee8da"/>
+  <polygon points="160,32 176,32 176,48 160,48" fill="#eee8da"/>
+  <polygon points="176,32 192,32 192,48 176,48" fill="#bc9954"/>
+  <polygon points="176,48 192,48 192,64 176,64" fill="#bc9954"/>
+  <polygon points="160,48 176,48 176,64 160,64" fill="#bc9954"/>
+  <polygon points="192,32 224,32 224,42 192,38" fill="#204b83"/>
+  <polygon points="192,38 224,42 224,48 192,48" fill="#a8243b"/>
+  <polygon points="192,48 224,48 224,54 192,58" fill="#a8243b"/>
+  <polygon points="192,58 224,54 224,64 192,64" fill="#204b83"/>
+  <polygon points="224,32 256,32 246,48" fill="#a8243b"/>
+  <polygon points="256,32 256,64 246,48" fill="#204b83"/>
+  <polygon points="256,64 224,64 246,48" fill="#bc9954"/>
+  <polygon points="224,64 224,32 246,48" fill="#bc9954"/>
+  <polygon points="0,64 32,64 22,80" fill="#eee8da"/>
+  <polygon points="32,64 32,96 22,80" fill="#bc9954"/>
+  <polygon points="32,96 0,96 22,80" fill="#a8243b"/>
+  <polygon points="0,96 0,64 22,80" fill="#204b83"/>
+  <polygon points="32,64 48,64 48,80 32,80" fill="#eee8da"/>
+  <polygon points="48,64 64,64 64,80 48,80" fill="#bc9954"/>
+  <polygon points="48,80 64,80 64,96 48,96" fill="#eee8da"/>
+  <polygon points="32,80 48,80 48,96 32,96" fill="#204b83"/>
+  <polygon points="64,64 96,64 96,74 64,70" fill="#eee8da"/>
+  <polygon points="64,70 96,74 96,80 64,80" fill="#bc9954"/>
+  <polygon points="64,80 96,80 96,86 64,90" fill="#eee8da"/>
+  <polygon points="64,90 96,86 96,96 64,96" fill="#eee8da"/>
+  <polygon points="96,64 128,64 106,80" fill="#204b83"/>
+  <polygon points="128,64 128,96 106,80" fill="#a8243b"/>
+  <polygon points="128,96 96,96 106,80" fill="#a8243b"/>
+  <polygon points="96,96 96,64 106,80" fill="#204b83"/>
+  <polygon points="128,64 144,64 144,80 128,80" fill="#204b83"/>
+  <polygon points="144,64 160,64 160,80 144,80" fill="#a8243b"/>
+  <polygon points="144,80 160,80 160,96 144,96" fill="#a8243b"/>
+  <polygon points="128,80 144,80 144,96 128,96" fill="#eee8da"/>
+  <polygon points="160,64 192,64 192,74 160,70" fill="#eee8da"/>
+  <polygon points="160,70 192,74 192,80 160,80" fill="#bc9954"/>
+  <polygon points="160,80 192,80 192,86 160,90" fill="#204b83"/>
+  <polygon points="160,90 192,86 192,96 160,96" fill="#204b83"/>
+  <polygon points="192,64 224,64 214,80" fill="#204b83"/>
+  <polygon points="224,64 224,96 214,80" fill="#a8243b"/>
+  <polygon points="224,96 192,96 214,80" fill="#204b83"/>
+  <polygon points="192,96 192,64 214,80" fill="#eee8da"/>
+  <polygon points="224,64 240,64 240,80 224,80" fill="#a8243b"/>
+  <polygon points="240,64 256,64 256,80 240,80" fill="#bc9954"/>
+  <polygon points="240,80 256,80 256,96 240,96" fill="#eee8da"/>
+  <polygon points="224,80 240,80 240,96 224,96" fill="#bc9954"/>
+  <polygon points="0,96 16,96 16,112 0,112" fill="#204b83"/>
+  <polygon points="16,96 32,96 32,112 16,112" fill="#a8243b"/>
+  <polygon points="16,112 32,112 32,128 16,128" fill="#eee8da"/>
+  <polygon points="0,112 16,112 16,128 0,128" fill="#a8243b"/>
+  <polygon points="32,96 64,96 64,106 32,102" fill="#eee8da"/>
+  <polygon points="32,102 64,106 64,112 32,112" fill="#bc9954"/>
+  <polygon points="32,112 64,112 64,118 32,122" fill="#204b83"/>
+  <polygon points="32,122 64,118 64,128 32,128" fill="#204b83"/>
+  <polygon points="64,96 96,96 74,112" fill="#204b83"/>
+  <polygon points="96,96 96,128 74,112" fill="#a8243b"/>
+  <polygon points="96,128 64,128 74,112" fill="#204b83"/>
+  <polygon points="64,128 64,96 74,112" fill="#a8243b"/>
+  <polygon points="96,96 112,96 112,112 96,112" fill="#204b83"/>
+  <polygon points="112,96 128,96 128,112 112,112" fill="#a8243b"/>
+  <polygon points="112,112 128,112 128,128 112,128" fill="#a8243b"/>
+  <polygon points="96,112 112,112 112,128 96,128" fill="#204b83"/>
+  <polygon points="128,96 160,96 160,106 128,102" fill="#204b83"/>
+  <polygon points="128,102 160,106 160,112 128,112" fill="#eee8da"/>
+  <polygon points="128,112 160,112 160,118 128,122" fill="#a8243b"/>
+  <polygon points="128,122 160,118 160,128 128,128" fill="#eee8da"/>
+  <polygon points="160,96 192,96 182,112" fill="#eee8da"/>
+  <polygon points="192,96 192,128 182,112" fill="#bc9954"/>
+  <polygon points="192,128 160,128 182,112" fill="#bc9954"/>
+  <polygon points="160,128 160,96 182,112" fill="#204b83"/>
+  <polygon points="192,96 208,96 208,112 192,112" fill="#204b83"/>
+  <polygon points="208,96 224,96 224,112 208,112" fill="#a8243b"/>
+  <polygon points="208,112 224,112 224,128 208,128" fill="#eee8da"/>
+  <polygon points="192,112 208,112 208,128 192,128" fill="#eee8da"/>
+  <polygon points="224,96 256,96 256,106 224,102" fill="#204b83"/>
+  <polygon points="224,102 256,106 256,112 224,112" fill="#a8243b"/>
+  <polygon points="224,112 256,112 256,118 224,122" fill="#eee8da"/>
+  <polygon points="224,122 256,118 256,128 224,128" fill="#a8243b"/>
+  <polygon points="0,128 32,128 32,138 0,134" fill="#eee8da"/>
+  <polygon points="0,134 32,138 32,144 0,144" fill="#a8243b"/>
+  <polygon points="0,144 32,144 32,150 0,154" fill="#bc9954"/>
+  <polygon points="0,154 32,150 32,160 0,160" fill="#204b83"/>
+  <polygon points="32,128 64,128 42,144" fill="#a8243b"/>
+  <polygon points="64,128 64,160 42,144" fill="#204b83"/>
+  <polygon points="64,160 32,160 42,144" fill="#204b83"/>
+  <polygon points="32,160 32,128 42,144" fill="#bc9954"/>
+  <polygon points="64,128 80,128 80,144 64,144" fill="#bc9954"/>
+  <polygon points="80,128 96,128 96,144 80,144" fill="#bc9954"/>
+  <polygon points="80,144 96,144 96,160 80,160" fill="#a8243b"/>
+  <polygon points="64,144 80,144 80,160 64,160" fill="#204b83"/>
+  <polygon points="96,128 128,128 128,138 96,134" fill="#204b83"/>
+  <polygon points="96,134 128,138 128,144 96,144" fill="#bc9954"/>
+  <polygon points="96,144 128,144 128,150 96,154" fill="#204b83"/>
+  <polygon points="96,154 128,150 128,160 96,160" fill="#bc9954"/>
+  <polygon points="128,128 160,128 150,144" fill="#bc9954"/>
+  <polygon points="160,128 160,160 150,144" fill="#bc9954"/>
+  <polygon points="160,160 128,160 150,144" fill="#eee8da"/>
+  <polygon points="128,160 128,128 150,144" fill="#eee8da"/>
+  <polygon points="160,128 176,128 176,144 160,144" fill="#204b83"/>
+  <polygon points="176,128 192,128 192,144 176,144" fill="#204b83"/>
+  <polygon points="176,144 192,144 192,160 176,160" fill="#eee8da"/>
+  <polygon points="160,144 176,144 176,160 160,160" fill="#204b83"/>
+  <polygon points="192,128 224,128 224,138 192,134" fill="#bc9954"/>
+  <polygon points="192,134 224,138 224,144 192,144" fill="#bc9954"/>
+  <polygon points="192,144 224,144 224,150 192,154" fill="#eee8da"/>
+  <polygon points="192,154 224,150 224,160 192,160" fill="#204b83"/>
+  <polygon points="224,128 256,128 234,144" fill="#bc9954"/>
+  <polygon points="256,128 256,160 234,144" fill="#204b83"/>
+  <polygon points="256,160 224,160 234,144" fill="#a8243b"/>
+  <polygon points="224,160 224,128 234,144" fill="#eee8da"/>
+  <polygon points="0,160 32,160 10,176" fill="#bc9954"/>
+  <polygon points="32,160 32,192 10,176" fill="#bc9954"/>
+  <polygon points="32,192 0,192 10,176" fill="#204b83"/>
+  <polygon points="0,192 0,160 10,176" fill="#eee8da"/>
+  <polygon points="32,160 48,160 48,176 32,176" fill="#204b83"/>
+  <polygon points="48,160 64,160 64,176 48,176" fill="#204b83"/>
+  <polygon points="48,176 64,176 64,192 48,192" fill="#bc9954"/>
+  <polygon points="32,176 48,176 48,192 32,192" fill="#a8243b"/>
+  <polygon points="64,160 96,160 96,170 64,166" fill="#bc9954"/>
+  <polygon points="64,166 96,170 96,176 64,176" fill="#bc9954"/>
+  <polygon points="64,176 96,176 96,182 64,186" fill="#204b83"/>
+  <polygon points="64,186 96,182 96,192 64,192" fill="#bc9954"/>
+  <polygon points="96,160 128,160 118,176" fill="#204b83"/>
+  <polygon points="128,160 128,192 118,176" fill="#204b83"/>
+  <polygon points="128,192 96,192 118,176" fill="#bc9954"/>
+  <polygon points="96,192 96,160 118,176" fill="#a8243b"/>
+  <polygon points="128,160 144,160 144,176 128,176" fill="#bc9954"/>
+  <polygon points="144,160 160,160 160,176 144,176" fill="#bc9954"/>
+  <polygon points="144,176 160,176 160,192 144,192" fill="#bc9954"/>
+  <polygon points="128,176 144,176 144,192 128,192" fill="#eee8da"/>
+  <polygon points="160,160 192,160 192,170 160,166" fill="#204b83"/>
+  <polygon points="160,166 192,170 192,176 160,176" fill="#204b83"/>
+  <polygon points="160,176 192,176 192,182 160,186" fill="#bc9954"/>
+  <polygon points="160,186 192,182 192,192 160,192" fill="#204b83"/>
+  <polygon points="192,160 224,160 202,176" fill="#bc9954"/>
+  <polygon points="224,160 224,192 202,176" fill="#bc9954"/>
+  <polygon points="224,192 192,192 202,176" fill="#bc9954"/>
+  <polygon points="192,192 192,160 202,176" fill="#bc9954"/>
+  <polygon points="224,160 240,160 240,176 224,176" fill="#204b83"/>
+  <polygon points="240,160 256,160 256,176 240,176" fill="#bc9954"/>
+  <polygon points="240,176 256,176 256,192 240,192" fill="#a8243b"/>
+  <polygon points="224,176 240,176 240,192 224,192" fill="#eee8da"/>
+  <polygon points="0,192 16,192 16,208 0,208" fill="#a8243b"/>
+  <polygon points="16,192 32,192 32,208 16,208" fill="#a8243b"/>
+  <polygon points="16,208 32,208 32,224 16,224" fill="#a8243b"/>
+  <polygon points="0,208 16,208 16,224 0,224" fill="#a8243b"/>
+  <polygon points="32,192 64,192 64,202 32,198" fill="#bc9954"/>
+  <polygon points="32,198 64,202 64,208 32,208" fill="#204b83"/>
+  <polygon points="32,208 64,208 64,214 32,218" fill="#a8243b"/>
+  <polygon points="32,218 64,214 64,224 32,224" fill="#bc9954"/>
+  <polygon points="64,192 96,192 86,208" fill="#a8243b"/>
+  <polygon points="96,192 96,224 86,208" fill="#a8243b"/>
+  <polygon points="96,224 64,224 86,208" fill="#a8243b"/>
+  <polygon points="64,224 64,192 86,208" fill="#204b83"/>
+  <polygon points="96,192 112,192 112,208 96,208" fill="#bc9954"/>
+  <polygon points="112,192 128,192 128,208 112,208" fill="#bc9954"/>
+  <polygon points="112,208 128,208 128,224 112,224" fill="#a8243b"/>
+  <polygon points="96,208 112,208 112,224 96,224" fill="#eee8da"/>
+  <polygon points="128,192 160,192 160,202 128,198" fill="#eee8da"/>
+  <polygon points="128,198 160,202 160,208 128,208" fill="#eee8da"/>
+  <polygon points="128,208 160,208 160,214 128,218" fill="#eee8da"/>
+  <polygon points="128,218 160,214 160,224 128,224" fill="#a8243b"/>
+  <polygon points="160,192 192,192 170,208" fill="#a8243b"/>
+  <polygon points="192,192 192,224 170,208" fill="#a8243b"/>
+  <polygon points="192,224 160,224 170,208" fill="#eee8da"/>
+  <polygon points="160,224 160,192 170,208" fill="#204b83"/>
+  <polygon points="192,192 208,192 208,208 192,208" fill="#204b83"/>
+  <polygon points="208,192 224,192 224,208 208,208" fill="#bc9954"/>
+  <polygon points="208,208 224,208 224,224 208,224" fill="#eee8da"/>
+  <polygon points="192,208 208,208 208,224 192,224" fill="#bc9954"/>
+  <polygon points="224,192 256,192 256,202 224,198" fill="#a8243b"/>
+  <polygon points="224,198 256,202 256,208 224,208" fill="#a8243b"/>
+  <polygon points="224,208 256,208 256,214 224,218" fill="#204b83"/>
+  <polygon points="224,218 256,214 256,224 224,224" fill="#a8243b"/>
+  <polygon points="0,224 32,224 32,234 0,230" fill="#204b83"/>
+  <polygon points="0,230 32,234 32,240 0,240" fill="#bc9954"/>
+  <polygon points="0,240 32,240 32,246 0,250" fill="#204b83"/>
+  <polygon points="0,250 32,246 32,256 0,256" fill="#204b83"/>
+  <polygon points="32,224 64,224 54,240" fill="#a8243b"/>
+  <polygon points="64,224 64,256 54,240" fill="#a8243b"/>
+  <polygon points="64,256 32,256 54,240" fill="#204b83"/>
+  <polygon points="32,256 32,224 54,240" fill="#eee8da"/>
+  <polygon points="64,224 80,224 80,240 64,240" fill="#bc9954"/>
+  <polygon points="80,224 96,224 96,240 80,240" fill="#204b83"/>
+  <polygon points="80,240 96,240 96,256 80,256" fill="#204b83"/>
+  <polygon points="64,240 80,240 80,256 64,256" fill="#204b83"/>
+  <polygon points="96,224 128,224 128,234 96,230" fill="#a8243b"/>
+  <polygon points="96,230 128,234 128,240 96,240" fill="#a8243b"/>
+  <polygon points="96,240 128,240 128,246 96,250" fill="#204b83"/>
+  <polygon points="96,250 128,246 128,256 96,256" fill="#bc9954"/>
+  <polygon points="128,224 160,224 138,240" fill="#bc9954"/>
+  <polygon points="160,224 160,256 138,240" fill="#bc9954"/>
+  <polygon points="160,256 128,256 138,240" fill="#204b83"/>
+  <polygon points="128,256 128,224 138,240" fill="#eee8da"/>
+  <polygon points="160,224 176,224 176,240 160,240" fill="#a8243b"/>
+  <polygon points="176,224 192,224 192,240 176,240" fill="#a8243b"/>
+  <polygon points="176,240 192,240 192,256 176,256" fill="#bc9954"/>
+  <polygon points="160,240 176,240 176,256 160,256" fill="#eee8da"/>
+  <polygon points="192,224 224,224 224,234 192,230" fill="#bc9954"/>
+  <polygon points="192,230 224,234 224,240 192,240" fill="#bc9954"/>
+  <polygon points="192,240 224,240 224,246 192,250" fill="#bc9954"/>
+  <polygon points="192,250 224,246 224,256 192,256" fill="#a8243b"/>
+  <polygon points="224,224 256,224 246,240" fill="#a8243b"/>
+  <polygon points="256,224 256,256 246,240" fill="#a8243b"/>
+  <polygon points="256,256 224,256 246,240" fill="#bc9954"/>
+  <polygon points="224,256 224,224 246,240" fill="#bc9954"/>
+  <polygon points="0,256 32,256 22,272" fill="#bc9954"/>
+  <polygon points="32,256 32,288 22,272" fill="#bc9954"/>
+  <polygon points="32,288 0,288 22,272" fill="#a8243b"/>
+  <polygon points="0,288 0,256 22,272" fill="#204b83"/>
+  <polygon points="32,256 48,256 48,272 32,272" fill="#a8243b"/>
+  <polygon points="48,256 64,256 64,272 48,272" fill="#eee8da"/>
+  <polygon points="48,272 64,272 64,288 48,288" fill="#a8243b"/>
+  <polygon points="32,272 48,272 48,288 32,288" fill="#eee8da"/>
+  <polygon points="64,256 96,256 96,266 64,262" fill="#bc9954"/>
+  <polygon points="64,262 96,266 96,272 64,272" fill="#bc9954"/>
+  <polygon points="64,272 96,272 96,278 64,282" fill="#204b83"/>
+  <polygon points="64,282 96,278 96,288 64,288" fill="#204b83"/>
+  <polygon points="96,256 128,256 106,272" fill="#a8243b"/>
+  <polygon points="128,256 128,288 106,272" fill="#eee8da"/>
+  <polygon points="128,288 96,288 106,272" fill="#eee8da"/>
+  <polygon points="96,288 96,256 106,272" fill="#a8243b"/>
+  <polygon points="128,256 144,256 144,272 128,272" fill="#bc9954"/>
+  <polygon points="144,256 160,256 160,272 144,272" fill="#a8243b"/>
+  <polygon points="144,272 160,272 160,288 144,288" fill="#eee8da"/>
+  <polygon points="128,272 144,272 144,288 128,288" fill="#204b83"/>
+  <polygon points="160,256 192,256 192,266 160,262" fill="#a8243b"/>
+  <polygon points="160,262 192,266 192,272 160,272" fill="#eee8da"/>
+  <polygon points="160,272 192,272 192,278 160,282" fill="#eee8da"/>
+  <polygon points="160,282 192,278 192,288 160,288" fill="#204b83"/>
+  <polygon points="192,256 224,256 214,272" fill="#bc9954"/>
+  <polygon points="224,256 224,288 214,272" fill="#a8243b"/>
+  <polygon points="224,288 192,288 214,272" fill="#eee8da"/>
+  <polygon points="192,288 192,256 214,272" fill="#bc9954"/>
+  <polygon points="224,256 240,256 240,272 224,272" fill="#a8243b"/>
+  <polygon points="240,256 256,256 256,272 240,272" fill="#eee8da"/>
+  <polygon points="240,272 256,272 256,288 240,288" fill="#204b83"/>
+  <polygon points="224,272 240,272 240,288 224,288" fill="#a8243b"/>
+  <polygon points="0,288 16,288 16,304 0,304" fill="#bc9954"/>
+  <polygon points="16,288 32,288 32,304 16,304" fill="#eee8da"/>
+  <polygon points="16,304 32,304 32,320 16,320" fill="#eee8da"/>
+  <polygon points="0,304 16,304 16,320 0,320" fill="#bc9954"/>
+  <polygon points="32,288 64,288 64,298 32,294" fill="#eee8da"/>
+  <polygon points="32,294 64,298 64,304 32,304" fill="#204b83"/>
+  <polygon points="32,304 64,304 64,310 32,314" fill="#204b83"/>
+  <polygon points="32,314 64,310 64,320 32,320" fill="#eee8da"/>
+  <polygon points="64,288 96,288 74,304" fill="#a8243b"/>
+  <polygon points="96,288 96,320 74,304" fill="#eee8da"/>
+  <polygon points="96,320 64,320 74,304" fill="#204b83"/>
+  <polygon points="64,320 64,288 74,304" fill="#bc9954"/>
+  <polygon points="96,288 112,288 112,304 96,304" fill="#bc9954"/>
+  <polygon points="112,288 128,288 128,304 112,304" fill="#eee8da"/>
+  <polygon points="112,304 128,304 128,320 112,320" fill="#204b83"/>
+  <polygon points="96,304 112,304 112,320 96,320" fill="#204b83"/>
+  <polygon points="128,288 160,288 160,298 128,294" fill="#a8243b"/>
+  <polygon points="128,294 160,298 160,304 128,304" fill="#eee8da"/>
+  <polygon points="128,304 160,304 160,310 128,314" fill="#bc9954"/>
+  <polygon points="128,314 160,310 160,320 128,320" fill="#a8243b"/>
+  <polygon points="160,288 192,288 182,304" fill="#a8243b"/>
+  <polygon points="192,288 192,320 182,304" fill="#a8243b"/>
+  <polygon points="192,320 160,320 182,304" fill="#eee8da"/>
+  <polygon points="160,320 160,288 182,304" fill="#a8243b"/>
+  <polygon points="192,288 208,288 208,304 192,304" fill="#a8243b"/>
+  <polygon points="208,288 224,288 224,304 208,304" fill="#eee8da"/>
+  <polygon points="208,304 224,304 224,320 208,320" fill="#bc9954"/>
+  <polygon points="192,304 208,304 208,320 192,320" fill="#bc9954"/>
+  <polygon points="224,288 256,288 256,298 224,294" fill="#bc9954"/>
+  <polygon points="224,294 256,298 256,304 224,304" fill="#eee8da"/>
+  <polygon points="224,304 256,304 256,310 224,314" fill="#204b83"/>
+  <polygon points="224,314 256,310 256,320 224,320" fill="#204b83"/>
+  <polygon points="0,320 32,320 32,330 0,326" fill="#a8243b"/>
+  <polygon points="0,326 32,330 32,336 0,336" fill="#204b83"/>
+  <polygon points="0,336 32,336 32,342 0,346" fill="#a8243b"/>
+  <polygon points="0,346 32,342 32,352 0,352" fill="#a8243b"/>
+  <polygon points="32,320 64,320 42,336" fill="#a8243b"/>
+  <polygon points="64,320 64,352 42,336" fill="#a8243b"/>
+  <polygon points="64,352 32,352 42,336" fill="#204b83"/>
+  <polygon points="32,352 32,320 42,336" fill="#bc9954"/>
+  <polygon points="64,320 80,320 80,336 64,336" fill="#a8243b"/>
+  <polygon points="80,320 96,320 96,336 80,336" fill="#204b83"/>
+  <polygon points="80,336 96,336 96,352 80,352" fill="#a8243b"/>
+  <polygon points="64,336 80,336 80,352 64,352" fill="#204b83"/>
+  <polygon points="96,320 128,320 128,330 96,326" fill="#a8243b"/>
+  <polygon points="96,326 128,330 128,336 96,336" fill="#eee8da"/>
+  <polygon points="96,336 128,336 128,342 96,346" fill="#a8243b"/>
+  <polygon points="96,346 128,342 128,352 96,352" fill="#eee8da"/>
+  <polygon points="128,320 160,320 150,336" fill="#a8243b"/>
+  <polygon points="160,320 160,352 150,336" fill="#204b83"/>
+  <polygon points="160,352 128,352 150,336" fill="#eee8da"/>
+  <polygon points="128,352 128,320 150,336" fill="#a8243b"/>
+  <polygon points="160,320 176,320 176,336 160,336" fill="#a8243b"/>
+  <polygon points="176,320 192,320 192,336 176,336" fill="#eee8da"/>
+  <polygon points="176,336 192,336 192,352 176,352" fill="#a8243b"/>
+  <polygon points="160,336 176,336 176,352 160,352" fill="#eee8da"/>
+  <polygon points="192,320 224,320 224,330 192,326" fill="#204b83"/>
+  <polygon points="192,326 224,330 224,336 192,336" fill="#a8243b"/>
+  <polygon points="192,336 224,336 224,342 192,346" fill="#eee8da"/>
+  <polygon points="192,346 224,342 224,352 192,352" fill="#a8243b"/>
+  <polygon points="224,320 256,320 234,336" fill="#eee8da"/>
+  <polygon points="256,320 256,352 234,336" fill="#eee8da"/>
+  <polygon points="256,352 224,352 234,336" fill="#eee8da"/>
+  <polygon points="224,352 224,320 234,336" fill="#bc9954"/>
+</svg>
