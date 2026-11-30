@@ -11,7 +11,8 @@
 ## Institutional track
 
 - 0.3.1: internal reference collection, bilingual exhibition, provenance catalog, preservation and interpretation standard, catalog regression checks (implemented).
-- Next: visual accessibility audit, printed exhibition validation, documented historical bibliography and curator-facing public educational materials.
+- 0.3.2: bilingual historical exhibit with five documented sources, three public art-appreciation activities and navigation (implemented).
+- Next: visual accessibility audit, printed exhibition validation and curator-facing exhibition materials.
 - Institutional work does not include development of covert communication capabilities. Existing protected-mode proposals remain historical plans, unimplemented and outside this track.
 
 | Version | Name | Deliverable / acceptance |

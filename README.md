@@ -1,6 +1,6 @@
 # DK ChromaCipher
 
-**Where art becomes language.** | DK Softworks | v0.3.1 · Architect
+**Where art becomes language.** | DK Softworks | v0.3.2 · Architect
 
 [Русская версия](README.ru.md)
 
@@ -11,6 +11,8 @@ CCC-1 implements four triangular faces per tile, four colours and a positional a
 ## Reference collection
 
 [View the public exhibition](collection/index.html) · [Catalog](collection/catalog.json) · [Institutional development standard](docs/institutional-standard.md). Four existing artworks, bilingual exhibition labels, published readings and provenance records. Independent project collection; no museum affiliation is claimed.
+
+[Historical context](collection/history.html) · [Learning gallery](collection/learn.html). Documented historical comparisons and three public art-appreciation activities.
 
 ## Try it
 

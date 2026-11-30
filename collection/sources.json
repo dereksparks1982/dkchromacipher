@@ -1,0 +1,55 @@
+{
+  "reviewDate": "2026-11-29",
+  "sources": [
+    {
+      "id": "herbin-pompidou",
+      "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cBAgzGE",
+      "institution": "Centre Pompidou",
+      "title": "Vendredi 1",
+      "ruInstitution": "Центр Помпиду",
+      "ruTitle": "Пятница 1",
+      "description": "The museum dates the beginning of Herbin's plastic alphabet compositions to 1942 and describes connections between letters, forms, colours and musical notes.",
+      "ruDescription": "Музей относит начало композиций по пластическому алфавиту Эрбена к 1942 году и описывает связи между буквами, формами, цветами и музыкальными нотами."
+    },
+    {
+      "id": "herbin-met",
+      "url": "https://www.metmuseum.org/art/collection/search/904837",
+      "institution": "Metropolitan Museum of Art",
+      "title": "Mineur",
+      "ruInstitution": "Метрополитен-музей",
+      "ruTitle": "Шахтёр",
+      "description": "The collection record places Herbin's abstract vocabulary in the context of his 1949 theoretical publication and the relationship between writing, music and art.",
+      "ruDescription": "Каталожная запись связывает абстрактный словарь Эрбена с его теоретическим трудом 1949 года и взаимодействием письменности, музыки и искусства."
+    },
+    {
+      "id": "faur",
+      "url": "https://www.christianfaur.com/color/",
+      "institution": "Christian Faur",
+      "title": "The Color Alphabet",
+      "ruInstitution": "Кристиан Фор",
+      "ruTitle": "Цветовой алфавит",
+      "description": "The artist describes assigning 26 distinct hues to the English alphabet. This is an artist's primary account of an independent colour-based writing practice.",
+      "ruDescription": "Художник описывает сопоставление двадцати шести различных цветов буквам английского алфавита. Это первичный источник о самостоятельной художественной практике."
+    },
+    {
+      "id": "faur-book",
+      "url": "https://www.christianfaur.com/NewSite/2018/06/18/remarks-on-colour/",
+      "institution": "Christian Faur",
+      "title": "Remarks on Colour",
+      "ruInstitution": "Кристиан Фор",
+      "ruTitle": "Заметки о цвете",
+      "description": "The artist documents a book project using his colour alphabet to represent a philosophical text.",
+      "ruDescription": "Художник документирует книжный проект, в котором его цветовой алфавит используется для представления философского текста."
+    },
+    {
+      "id": "dagostino",
+      "url": "https://www.bmcc.cuny.edu/sfac/text-ure/",
+      "institution": "Borough of Manhattan Community College, Shirley Fiterman Art Center",
+      "title": "Text/ure",
+      "ruInstitution": "Колледж района Манхэттен, Художественный центр Ширли Фитерман",
+      "ruTitle": "Текст и фактура",
+      "description": "The exhibition identifies Paul D'Agostino's Chromatic Alphabet as a 26-panel work made in 2013–2015. It provides another documented example of text-oriented contemporary art.",
+      "ruDescription": "Выставка представляет хроматический алфавит Пола Д’Агостино как произведение из двадцати шести панелей, созданное в 2013–2015 годах. Это ещё один документированный пример современного искусства, связанного с текстом."
+    }
+  ]
+}

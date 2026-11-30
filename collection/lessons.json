@@ -1,0 +1,42 @@
+{
+  "lessons": [
+    {
+      "id": "compare",
+      "en": "One text, different palettes",
+      "ru": "Один текст, разные палитры",
+      "works": [
+        "DKC-0001",
+        "DKC-0002"
+      ],
+      "prompt": "Compare the two studies before reading their labels. Which appears warmer, and which appears more restrained? Identify three visual differences and one similarity.",
+      "promptRu": "Сравните два этюда до чтения подписей. Какой кажется теплее, а какой сдержаннее? Назовите три различия и одно сходство.",
+      "answer": "Both works have the same published reading and grid dimensions. Their palettes differ. The emotional impressions are subjective; there is no single correct aesthetic answer.",
+      "answerRu": "У произведений одинаковое опубликованное прочтение и размеры сетки. Палитры различаются. Эмоциональные впечатления субъективны; единственного верного эстетического ответа нет."
+    },
+    {
+      "id": "geometry",
+      "en": "Composition and rhythm",
+      "ru": "Композиция и ритм",
+      "works": [
+        "DKC-0001",
+        "DKC-0003"
+      ],
+      "prompt": "Locate triangular and quadrilateral regions. Compare the direction of the compositions and describe how repeated shapes affect visual rhythm.",
+      "promptRu": "Найдите треугольные и четырёхугольные области. Сравните направление композиций и опишите влияние повторяющихся форм на зрительный ритм.",
+      "answer": "Foundation has a wide canvas and triangular facets. The Constructivist study is vertical and includes squares, bands and triangles. Both share the same published text.",
+      "answerRu": "Основание имеет широкий формат и треугольные грани. Конструктивистский этюд имеет вертикальный формат, квадраты, полосы и треугольники. Опубликованное прочтение совпадает."
+    },
+    {
+      "id": "curation",
+      "en": "Write a museum label",
+      "ru": "Напишите музейную этикетку",
+      "works": [
+        "DKC-0004"
+      ],
+      "prompt": "Write a short label for a visitor unfamiliar with visual languages. Distinguish the title, medium, published reading and your own interpretation. Do not claim a museum owns the work.",
+      "promptRu": "Напишите короткую этикетку для посетителя, незнакомого с визуальными языками. Разделите название, материал, опубликованное прочтение и собственную интерпретацию. Не утверждайте, что произведение принадлежит музею.",
+      "answer": "An example: Stained-glass study, digital vector artwork, project version 0.3.0. Published reading: Geometry and colour. The uneven triangular facets evoke the rhythm of stained glass.",
+      "answerRu": "Пример: Витражный этюд, цифровое векторное изображение, версия проекта 0.3.0. Прочтение: Геометрия и цвет. Неравномерные треугольные грани напоминают ритм витража."
+    }
+  ]
+}

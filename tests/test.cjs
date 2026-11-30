@@ -7,4 +7,5 @@ const architect=require("./architect.cjs")(api);
 const path=require("node:path");
 const root=path.join(__dirname,"..");
 const collection=require("./collection.cjs")(api,require("../collection/catalog.json"),p=>fs.readFileSync(path.join(root,p),"utf8"));
-console.log("PASS: "+(base+next+architect+collection)+" assertions");
+const education=require("./education.cjs")(require("../collection/catalog.json"),require("../collection/sources.json"),require("../collection/lessons.json"),p=>fs.readFileSync(path.join(root,p),"utf8"),p=>fs.existsSync(path.join(root,p)));
+console.log("PASS: "+(base+next+architect+collection+education)+" assertions");
