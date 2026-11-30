@@ -1,12 +1,16 @@
 # DK ChromaCipher
 
-**Where art becomes language.** | DK Softworks | v0.3.0 · Architect
+**Where art becomes language.** | DK Softworks | v0.3.1 · Architect
 
 [Русская версия](README.ru.md)
 
 ChromaCipher is a visual language project. Visible colour, geometry and position constitute the message, rather than hidden pixel bits or metadata.
 
 CCC-1 implements four triangular faces per tile, four colours and a positional alphabet. ChromaCanvas generates SVG artwork; ChromaReader decodes visible polygon geometry back into Unicode text. English, Russian and other languages work offline.
+
+## Reference collection
+
+[View the public exhibition](collection/index.html) · [Catalog](collection/catalog.json) · [Institutional development standard](docs/institutional-standard.md). Four existing artworks, bilingual exhibition labels, published readings and provenance records. Independent project collection; no museum affiliation is claimed.
 
 ## Try it
 

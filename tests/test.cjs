@@ -4,4 +4,7 @@ const fs=require("node:fs");
 const base=require("./cases.cjs")(api);
 const next=require("./scribe.cjs")(api,fs.readFileSync(require("node:path").join(__dirname,"../examples/foundation.svg"),"utf8"));
 const architect=require("./architect.cjs")(api);
-console.log("PASS: "+(base+next+architect)+" assertions");
+const path=require("node:path");
+const root=path.join(__dirname,"..");
+const collection=require("./collection.cjs")(api,require("../collection/catalog.json"),p=>fs.readFileSync(path.join(root,p),"utf8"));
+console.log("PASS: "+(base+next+architect+collection)+" assertions");

@@ -8,6 +8,12 @@
 - Confidentiality and authentication must rely on established reviewed cryptographic primitives, not secret geometric rules.
 - Offline operation, English and Russian, backwards compatibility and explicit tests at each milestone.
 
+## Institutional track
+
+- 0.3.1: internal reference collection, bilingual exhibition, provenance catalog, preservation and interpretation standard, catalog regression checks (implemented).
+- Next: visual accessibility audit, printed exhibition validation, documented historical bibliography and curator-facing public educational materials.
+- Institutional work does not include development of covert communication capabilities. Existing protected-mode proposals remain historical plans, unimplemented and outside this track.
+
 | Version | Name | Deliverable / acceptance |
 |---|---|---|
 | 0.1.0 | Foundation | Implemented: visible coordinate alphabet, canonical SVG, decoder and tests |
